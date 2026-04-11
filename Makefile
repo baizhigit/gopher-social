@@ -1,5 +1,5 @@
-# include .envrc
-# MIGRATIONS_PATH = ./cmd/migrate/migrations
+include .envrc
+MIGRATIONS_PATH = ./cmd/migrate/migrations
 
 ARCH := $(shell dpkg --print-architecture)
 MKFILE_PATH := $(abspath $(lastword $(MAKEFILE_LIST)))
